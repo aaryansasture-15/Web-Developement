@@ -1,0 +1,139 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f7fa;
+color:#333;
+}
+
+header{
+background:#ff914d;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+.hero img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.about{
+padding:40px;
+text-align:center;
+width:70%;
+margin:auto;
+}
+
+.info-grid{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+width:280px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card ul{
+list-style:none;
+padding:0;
+}
+
+.card li{
+padding:6px 0;
+}
+
+.gallery{
+text-align:center;
+padding:40px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+padding:20px;
+}
+
+.gallery-grid img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+transition:0.1s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+.care{
+padding:40px;
+background:white;
+}
+
+.care-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.care-card{
+background:#f9f9f9;
+padding:20px;
+border-radius:10px;
+}
+
+.facts{
+padding:40px;
+text-align:center;
+}
+
+.facts ul{
+list-style:none;
+padding:0;
+}
+
+.facts li{
+padding:8px;
+}
+
+.adopt{
+text-align:center;
+padding:40px;
+background:#fff3e8;
+}
+
+.btn{
+padding:15px 30px;
+background:#ff914d;
+border:none;
+color:white;
+font-size:18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#e6732a;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
